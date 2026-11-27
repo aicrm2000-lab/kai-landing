@@ -34,7 +34,7 @@
 <meta property="og:site_name" content="Kai">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-09-24">
-<meta property="article:modified_time" content="2026-09-24">
+<meta property="article:modified_time" content="2026-11-27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -110,7 +110,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 <nav class="crumbs" aria-label="Breadcrumb"><a href="https://aii-crm.com/">Kai</a> › <a href="https://aii-crm.com/guides/">Guides</a> › AI assistant for amoCRM</nav>
 
 <h1>AI Assistants for amoCRM: What They Do, How to Choose (2026)</h1>
-<p class="meta">Kai Team · Updated 24 September 2026</p>
+<p class="meta">Kai Team · Updated 27 November 2026</p>
 
 <p class="lead">"AI assistant for amoCRM" means four different kinds of tools in 2026: the built-in amoAI (Copilot and AI agent on Kommo), which helps write replies and summarize chats; customer-facing chatbots; no-code connectors that move data between services; and setup assistants like Kai that build pipelines, fields and automations from a chat message. Pick the one that matches the job — selling in chats, wiring services together, or configuring the CRM itself — not the one with the biggest "AI" badge.</p>
 
@@ -118,6 +118,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 <h2>TL;DR</h2>
 <ul>
 <li><strong>amoAI and Kommo Copilot</strong> live inside conversations (summaries, suggested replies, text edits) and never touch CRM structure. amoAI needs the amoCRM "Профессиональный" or "Enterprise" plan; Copilot ships with Kommo plans from Base up.</li>
+<li><strong>Amma</strong>, amoCRM's own assistant, sets up sales stages and lead fields when an account is created and answers analytics questions; requests are paid for with tokens.</li>
 <li><strong>Chatbots</strong> (Salesbot, Salebot, ChatAI) talk to customers; <strong>no-code connectors</strong> (Albato, ApiX-Drive, Make, Zapier, n8n) move data. Neither designs your pipeline.</li>
 <li><strong>Kai</strong>, a setup assistant, connects to amoCRM or Kommo in one click via OAuth and runs 60+ API actions: pipelines, fields, automations, integrations, analytics.</li>
 <li><strong>Money:</strong> Kai from €29/month, 3-day trial, no card; an integrator typically takes 3–5 weeks and, in Russia, from 30,000 to 150,000 RUB and more (≈ $365–1,830 or €335–1,670); bots and connectors bill on their own plans.</li>
@@ -129,6 +130,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 
 <h3>1. Built-in: amoAI, Kommo Copilot and AI agent</h3>
 <p>In amoCRM, amoAI is a button in the message composer: it rewrites text, fixes typos, changes tone, summarizes a thread into a note and suggests replies. Admins switch it on under <span class="path">Настройки → amoAI</span>. On Kommo, Copilot writes lead summaries, suggests replies and offers to fill empty fields; the AI agent answers incoming customer messages and qualifies leads. None of them creates pipelines, fields or automations — they are helpers inside an already configured CRM.</p>
+<p>amoCRM also has Amma, the system's own AI assistant, added in 2026. When a new account is created, it helps set up sales stages, create lead fields, add users and connect the first messenger; after that it answers questions about sales analytics. Requests to Amma are paid for with tokens: some are included in the plan, more can be bought separately. Details are on the <a href="https://www.amocrm.ru/support/amma-ai/amma-ai">amoCRM support page</a> (checked on 27 November 2026).</p>
 
 <h3>2. Customer-facing chatbots</h3>
 <p>Salesbot inside amoCRM and Kommo, external Salebot and ChatAI, plus Wazzup and Umnico, which bring WhatsApp and Telegram chats into the CRM. Their job is to reply to customers, capture requests, follow a script and tag leads. Pipeline structure stays your problem.</p>
@@ -172,6 +174,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 <thead><tr><th>Tool</th><th>What it changes in the CRM</th><th>Access</th><th>Rollback and control</th><th>Price</th></tr></thead>
 <tbody>
 <tr><td><strong>amoAI / Kommo Copilot</strong></td><td>Text, summaries, suggestions. No structural changes</td><td>Built in, enabled by an admin</td><td>Nothing to roll back</td><td>Included in the CRM plan ("Профессиональный", "Enterprise" on amoCRM)</td></tr>
+<tr><td><strong>Amma</strong> (amoCRM's assistant)</td><td>At account creation: sales stages, lead fields, users, first messenger. Then analytics</td><td>Built into amoCRM</td><td>You edit the result in settings</td><td>Tokens: some in the plan, more sold separately</td></tr>
 <tr><td><strong>Chatbots</strong> (Salesbot, Salebot, ChatAI)</td><td>Customer conversations, requests, tags</td><td>Built in or via API</td><td>You edit the script yourself</td><td>Bot subscription</td></tr>
 <tr><td><strong>No-code connectors</strong> (Albato, ApiX-Drive, Make, Zapier, n8n)</td><td>Move data between services</td><td>API key or the service's OAuth</td><td>You switch the link off</td><td>Subscription per operation</td></tr>
 <tr><td><strong>Setup assistant Kai</strong></td><td>Pipelines, fields, automations, integrations, analytics</td><td class="good">One-click OAuth, no keys</td><td>Plan before, report after</td><td>From €29/month, 3-day trial</td></tr>
@@ -192,8 +195,8 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 <section class="faq">
 <h2>FAQ</h2>
 
-<h3>How is amoAI different from Kai?</h3>
-<p>amoAI helps inside conversations: summaries, suggested replies, text edits. Kai is a setup assistant: it creates pipelines, fields and automations through the API. They do not compete and can be used together.</p>
+<h3>How are amoAI and Amma different from Kai?</h3>
+<p>amoAI helps inside conversations: summaries, suggested replies, text edits. Amma sets up stages and fields when an amoCRM account is created and answers analytics questions. Kai works with both amoCRM and Kommo: it asks about your business, shows a plan before any change, creates pipelines, fields and automations through the API and adjusts an account that is already set up. They can be used together.</p>
 
 <h3>Do I have to give the assistant my amoCRM login and password?</h3>
 <p>No. Kai connects through a widget in amoМаркет or Kommo Marketplace via OAuth; tokens are encrypted, and access is revoked from the installed-integrations tab of the marketplace.</p>
@@ -220,7 +223,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 
 <p><small>The integrator price follows <a href="https://vc.ru/marketing/2949862-stoimost-vnedreniya-amocrm">a public price overview for amoCRM implementation</a> by one integrator (vc.ru, June 2026). Dollar and euro figures are converted at the official <a href="https://www.cbr.ru/currency_base/daily/">Bank of Russia</a> rate on November 25, 2026. Prices were checked on November 25, 2026; we compare them with the sources once a year.</small></p>
 
-<p class="author">Author: Kai Team · Updated 2026-09-24 · <a href="https://aii-crm.com/guides/ai-assistant-for-amocrm.html" hreflang="ru">Читать по-русски</a></p>
+<p class="author">Author: Kai Team · Updated 2026-11-27 · <a href="https://aii-crm.com/guides/ai-assistant-for-amocrm.html" hreflang="ru">Читать по-русски</a></p>
 </article>
 </main>
 
@@ -236,7 +239,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
       "description": "Four kinds of AI for amoCRM and Kommo: amoAI/Copilot, chatbots, no-code connectors, setup assistants like Kai. How to choose, comparison, prices, limits.",
       "image": "https://aii-crm.com/og-image-v5.png",
       "datePublished": "2026-09-24",
-      "dateModified": "2026-09-24",
+      "dateModified": "2026-11-27",
       "inLanguage": "en",
       "author": {"@type": "Organization", "name": "Kai", "url": "https://aii-crm.com/"},
       "publisher": {"@type": "Organization", "name": "Kai", "url": "https://aii-crm.com/"}
@@ -244,7 +247,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "How is amoAI different from Kai?", "acceptedAnswer": {"@type": "Answer", "text": "amoAI helps inside conversations: summaries, suggested replies, text edits. Kai is a setup assistant: it creates pipelines, fields and automations through the API. They do not compete and can be used together."}},
+        {"@type": "Question", "name": "How are amoAI and Amma different from Kai?", "acceptedAnswer": {"@type": "Answer", "text": "amoAI helps inside conversations: summaries, suggested replies, text edits. Amma sets up stages and fields when an amoCRM account is created and answers analytics questions. Kai works with both amoCRM and Kommo: it asks about your business, shows a plan before any change, creates pipelines, fields and automations through the API and adjusts an account that is already set up. They can be used together."}},
         {"@type": "Question", "name": "Do I have to give the assistant my amoCRM login and password?", "acceptedAnswer": {"@type": "Answer", "text": "No. Kai connects through a widget in amoМаркет or Kommo Marketplace via OAuth; tokens are encrypted, and access is revoked from the installed-integrations tab of the marketplace."}},
         {"@type": "Question", "name": "Can I undo what the assistant did?", "acceptedAnswer": {"@type": "Answer", "text": "Kai shows the plan before changing anything and sends a report afterwards, so every action is known. There is no \"undo all\" button in amoCRM or Kommo: anything created is removed or renamed from the report, by hand or with a new Kai command."}},
         {"@type": "Question", "name": "Does a setup assistant replace an integrator?", "acceptedAnswer": {"@type": "Answer", "text": "For routine work — pipelines, fields, triggers, integrations with Telegram, Slack and Google Sheets — yes. Complex custom widgets, migrations and team training are still integrator work."}},

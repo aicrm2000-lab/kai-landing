@@ -35,7 +35,7 @@
 <meta property="og:site_name" content="Kai">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-09-24">
-<meta property="article:modified_time" content="2026-09-24">
+<meta property="article:modified_time" content="2026-11-27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -111,7 +111,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 <nav class="crumbs" aria-label="Percorso di navigazione"><a href="https://aii-crm.com/it/">Kai</a> › <a href="https://aii-crm.com/guides/it/">Guide</a> › Assistente IA per amoCRM</nav>
 
 <h1>Assistenti IA per amoCRM: cosa fanno e come sceglierli (2026)</h1>
-<p class="meta">Team Kai · Aggiornato il 24 settembre 2026</p>
+<p class="meta">Team Kai · Aggiornato il 27 novembre 2026</p>
 
 <p class="lead">Nel 2026 «assistente IA per amoCRM» indica quattro tipi di strumenti diversi: l'amoAI integrato (Copilot e agente IA su Kommo), che aiuta a scrivere risposte e riassumere le chat; i chatbot rivolti ai clienti; i connettori no-code che spostano dati tra servizi; e gli assistenti di configurazione come Kai, che costruiscono pipeline, campi e automazioni da un messaggio in chat. Scegli quello adatto al compito — vendere nelle chat, collegare servizi tra loro o configurare il CRM stesso — non quello con il bollino «IA» più grande.</p>
 
@@ -119,6 +119,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 <h2>In breve</h2>
 <ul>
 <li><strong>amoAI e Kommo Copilot</strong> vivono dentro le conversazioni (riepiloghi, risposte suggerite, correzioni di testo) e non toccano mai la struttura del CRM. amoAI richiede il piano «Профессиональный» o «Enterprise» di amoCRM; Copilot è incluso nei piani Kommo dal Base in su.</li>
+<li><strong>Amma</strong>, l'assistente proprio di amoCRM, imposta le fasi di vendita e i campi del lead alla creazione dell'account e risponde alle domande di analisi; le richieste si pagano con i token.</li>
 <li><strong>I chatbot</strong> (Salesbot, Salebot, ChatAI) parlano con i clienti; <strong>i connettori no-code</strong> (Albato, ApiX-Drive, Make, Zapier, n8n) spostano dati. Nessuno dei due progetta la tua pipeline.</li>
 <li><strong>Kai</strong>, un assistente di configurazione, si collega ad amoCRM o Kommo in un clic via OAuth ed esegue oltre 60 azioni API: pipeline, campi, automazioni, integrazioni, analisi.</li>
 <li><strong>Soldi:</strong> Kai da €29/mese, 3 giorni di prova, senza carta; un integratore di solito impiega 3–5 settimane e, in Russia, costa da 30.000 a 150.000 RUB e oltre (≈ $365–1.830 o €335–1.670); bot e connettori si pagano con i loro piani.</li>
@@ -130,6 +131,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 
 <h3>1. Integrati: amoAI, Kommo Copilot e agente IA</h3>
 <p>In amoCRM, amoAI è un pulsante nell'editor dei messaggi: riscrive il testo, corregge i refusi, cambia il tono, riassume una conversazione in una nota e suggerisce risposte. Gli amministratori lo attivano in <span class="path">Настройки → amoAI</span>. Su Kommo, Copilot scrive i riepiloghi dei lead, suggerisce risposte e propone di compilare i campi vuoti; l'agente IA risponde ai messaggi in arrivo dei clienti e qualifica i lead. Nessuno di loro crea pipeline, campi o automazioni — sono aiutanti dentro un CRM già configurato.</p>
+<p>amoCRM ha anche Amma, l'assistente IA del sistema stesso, arrivato nel 2026. Alla creazione di un nuovo account aiuta a impostare le fasi di vendita, creare i campi del lead, aggiungere utenti e collegare il primo messenger; poi risponde alle domande sull'analisi delle vendite. Le richieste ad Amma si pagano con i token: una parte è inclusa nel piano, il resto si acquista a parte. I dettagli sono sulla <a href="https://www.amocrm.ru/support/amma-ai/amma-ai">pagina di assistenza di amoCRM</a> (verificato il 27 novembre 2026).</p>
 
 <h3>2. Chatbot rivolti ai clienti</h3>
 <p>Salesbot dentro amoCRM e Kommo, Salebot e ChatAI esterni, più Wazzup e Umnico, che portano le chat di WhatsApp e Telegram nel CRM. Il loro compito è rispondere ai clienti, raccogliere richieste, seguire uno script e mettere tag ai lead. La struttura della pipeline resta un problema tuo.</p>
@@ -173,6 +175,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 <thead><tr><th>Strumento</th><th>Cosa modifica nel CRM</th><th>Accesso</th><th>Rollback e controllo</th><th>Prezzo</th></tr></thead>
 <tbody>
 <tr><td><strong>amoAI / Kommo Copilot</strong></td><td>Testi, riepiloghi, suggerimenti. Nessuna modifica strutturale</td><td>Integrato, lo attiva un amministratore</td><td>Niente da annullare</td><td>Incluso nel piano del CRM («Профессиональный», «Enterprise» su amoCRM)</td></tr>
+<tr><td><strong>Amma</strong> (assistente di amoCRM)</td><td>Alla creazione dell'account: fasi di vendita, campi del lead, utenti, primo messenger. Poi analisi</td><td>Integrato in amoCRM</td><td>Il risultato lo modifichi nelle impostazioni</td><td>Token: una parte nel piano, il resto a parte</td></tr>
 <tr><td><strong>Chatbot</strong> (Salesbot, Salebot, ChatAI)</td><td>Conversazioni con i clienti, richieste, tag</td><td>Integrati o via API</td><td>Lo script lo modifichi tu</td><td>Abbonamento al bot</td></tr>
 <tr><td><strong>Connettori no-code</strong> (Albato, ApiX-Drive, Make, Zapier, n8n)</td><td>Spostano dati tra servizi</td><td>Chiave API o OAuth del servizio</td><td>Disattivi tu il collegamento</td><td>Abbonamento a operazioni</td></tr>
 <tr><td><strong>Assistente di configurazione Kai</strong></td><td>Pipeline, campi, automazioni, integrazioni, analisi</td><td class="good">OAuth in un clic, senza chiavi</td><td>Piano prima, report dopo</td><td>Da €29/mese, 3 giorni di prova</td></tr>
@@ -193,8 +196,8 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 <section class="faq">
 <h2>FAQ</h2>
 
-<h3>In cosa amoAI è diverso da Kai?</h3>
-<p>amoAI aiuta dentro le conversazioni: riepiloghi, risposte suggerite, correzioni di testo. Kai è un assistente di configurazione: crea pipeline, campi e automazioni tramite l'API. Non sono in concorrenza e si possono usare insieme.</p>
+<h3>In cosa amoAI e Amma sono diversi da Kai?</h3>
+<p>amoAI aiuta dentro le conversazioni: riepiloghi, risposte suggerite, correzioni di testo. Amma imposta fasi e campi alla creazione di un account amoCRM e risponde alle domande di analisi. Kai lavora sia con amoCRM sia con Kommo: ti chiede della tua attività, mostra un piano prima di ogni modifica, crea pipeline, campi e automazioni tramite l'API e sistema un account già configurato. Si possono usare insieme.</p>
 
 <h3>Devo dare all'assistente login e password di amoCRM?</h3>
 <p>No. Kai si collega tramite un widget in amoМаркет o nel Kommo Marketplace via OAuth; i token sono cifrati e l'accesso si revoca dalla scheda delle integrazioni installate del marketplace.</p>
@@ -221,7 +224,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
 
 <p><small>Il prezzo dell'integratore si basa su <a href="https://vc.ru/marketing/2949862-stoimost-vnedreniya-amocrm">una panoramica pubblica dei prezzi di implementazione di amoCRM</a> pubblicata da un integratore (vc.ru, giugno 2026). Gli importi in dollari ed euro sono convertiti al tasso ufficiale della <a href="https://www.cbr.ru/currency_base/daily/">Banca di Russia</a> del 25 novembre 2026. Prezzi verificati il 25 novembre 2026; li confrontiamo con le fonti una volta all'anno.</small></p>
 
-<p class="author">Autore: Team Kai · Aggiornato il 24/09/2026 · <a href="https://aii-crm.com/guides/ai-assistant-for-amocrm.html" hreflang="ru">Leggi in russo</a></p>
+<p class="author">Autore: Team Kai · Aggiornato il 27/11/2026 · <a href="https://aii-crm.com/guides/ai-assistant-for-amocrm.html" hreflang="ru">Leggi in russo</a></p>
 </article>
 </main>
 
@@ -237,7 +240,7 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
       "description": "Quattro tipi di IA per amoCRM e Kommo: amoAI/Copilot, chatbot, connettori no-code, assistenti di configurazione come Kai. Come scegliere, confronto, prezzi, limiti.",
       "image": "https://aii-crm.com/og-image-v5.png",
       "datePublished": "2026-09-24",
-      "dateModified": "2026-09-24",
+      "dateModified": "2026-11-27",
       "inLanguage": "it",
       "author": {
         "@type": "Organization",
@@ -255,10 +258,10 @@ html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "In cosa amoAI è diverso da Kai?",
+          "name": "In cosa amoAI e Amma sono diversi da Kai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "amoAI aiuta dentro le conversazioni: riepiloghi, risposte suggerite, correzioni di testo. Kai è un assistente di configurazione: crea pipeline, campi e automazioni tramite l'API. Non sono in concorrenza e si possono usare insieme."
+            "text": "amoAI aiuta dentro le conversazioni: riepiloghi, risposte suggerite, correzioni di testo. Amma imposta fasi e campi alla creazione di un account amoCRM e risponde alle domande di analisi. Kai lavora sia con amoCRM sia con Kommo: ti chiede della tua attività, mostra un piano prima di ogni modifica, crea pipeline, campi e automazioni tramite l'API e sistema un account già configurato. Si possono usare insieme."
           }
         },
         {
