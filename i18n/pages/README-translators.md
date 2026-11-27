@@ -36,6 +36,11 @@ pages needs one key only.
    inside `<kbd>` stays Russian.
 5. Multi-line strings (example messages to Kai, written with `\n`) keep their line breaks in the same places.
 6. Valid JSON only: escape `"` as `\"` and `\` as `\\` inside values, newlines as `\n`; no comments, no trailing commas.
+7. Price marks `{{px:name}}` stay byte for byte, each one exactly as many times as in the source. The build replaces a
+   mark with a number, a range or a date in your language's format (1,825 / 1 825 / 1.825; November 25, 2026 /
+   25.11.2026), so write the sentence around it as if the number were already there. Currency signs next to a mark
+   (`${{px:…}}`, `€{{px:…}}`, `{{px:…}} ₽`, `{{px:…}} RUB`) are ordinary text: keep the sign, put it where your
+   language puts it. Never replace a mark with a number and never invent a mark.
 
 ## Style
 

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var h=document.documentElement,q=new URLSearchParams(location.search),d=new Date(),m=d.getMonth(),n=d.getDate(),dm=/(^|[.])aii-crm[.]com$/.test(location.hostname)?';domain=aii-crm.com':'',act=null,apr=-1;[['hw',(m===9&&n>=25)||(m===10&&n<=2)],['ny',(m===11&&n>=20)||(m===0&&n<=10)]].forEach(function(s){var k=s[0],season=s[1],on=season,st=null,p=q.get(k),pr=season?1:0;try{st=localStorage.getItem('kai_'+k);}catch(e){}try{var ck=document.cookie.match(new RegExp('(?:^|; )kai_'+k+'=([01])'));if(ck)st=ck[1];if(st==='0'||st==='1'){document.cookie='kai_'+k+'='+st+';max-age=31536000;path=/;SameSite=Lax'+dm;if(ck)localStorage.setItem('kai_'+k,st);}}catch(e){}if(st==='0')on=false;else if(st==='1')on=true;if(p==='1'){on=true;pr=2;}else if(p==='0')on=false;if(on&&(!act||pr>apr)){act=k;apr=pr;}});if(act)h.classList.add(act);}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Pipedrive'ı ChatGPT, Copilot ve Claude'a bağlama: 2026 rehberi | Kai</title>
+<meta name="description" content="Pipedrive'ı yapay zekaya bağlamanın dört yolu: ChatGPT ve Claude için resmi MCP sunucusu, Microsoft Copilot Studio; huniler, alanlar, otomasyonlar için Kai.">
+<meta name="keywords" content="Pipedrive ChatGPT bağlama, Pipedrive ChatGPT entegrasyonu, Pipedrive Copilot bağlama, Pipedrive Claude, Pipedrive MCP, Pipedrive yapay zeka asistanı, Pipedrive yapay zeka entegrasyonu, Pipedrive'a bağlı yapay zeka asistanı">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Kai Team">
+<link rel="canonical" href="https://aii-crm.com/guides/tr/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="ru" href="https://aii-crm.com/guides/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="en" href="https://aii-crm.com/guides/en/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="de" href="https://aii-crm.com/guides/de/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="fr" href="https://aii-crm.com/guides/fr/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="es" href="https://aii-crm.com/guides/es/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="pl" href="https://aii-crm.com/guides/pl/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="pt" href="https://aii-crm.com/guides/pt/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="it" href="https://aii-crm.com/guides/it/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="tr" href="https://aii-crm.com/guides/tr/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="be" href="https://aii-crm.com/guides/by/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="uk" href="https://aii-crm.com/guides/ua/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="ro" href="https://aii-crm.com/guides/ro/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="x-default" href="https://aii-crm.com/guides/en/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:site_name" content="Kai">
+<meta property="og:url" content="https://aii-crm.com/guides/tr/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<meta property="og:title" content="Pipedrive'ı ChatGPT, Copilot ve Claude'a bağlama: 2026 rehberi">
+<meta property="og:description" content="Pipedrive'ı yapay zekaya bağlamanın dört yolu: ChatGPT ve Claude için resmi MCP sunucusu, Microsoft Copilot Studio; huniler, alanlar, otomasyonlar için Kai.">
+<meta property="og:image" content="https://aii-crm.com/og-image-v5.png">
+<meta property="article:published_time" content="2026-11-25">
+<meta property="article:modified_time" content="2026-11-25">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pipedrive'ı ChatGPT, Copilot ve Claude'a bağlama: 2026 rehberi">
+<meta name="twitter:description" content="Pipedrive'ı yapay zekaya bağlamanın dört yolu: ChatGPT ve Claude için resmi MCP sunucusu, Microsoft Copilot Studio; huniler, alanlar, otomasyonlar için Kai.">
+<meta name="twitter:image" content="https://aii-crm.com/og-image-v5.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0A14;--bg-1:#100E20;--bg-2:#171332;--border:#241D45;--ink:#F4F2FF;--text:#CBC5E4;--muted:#8B83AC;--accent:#7C5CFF;--accent-2:#A78BFA;--good:#43E0A0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17.5px;line-height:1.65;overflow-x:hidden}
+a{color:var(--accent-2)}
+.header{border-bottom:1px solid var(--border);background:var(--bg-1)}
+.header-in{max-width:760px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:18px}
+.brand svg{width:28px;height:28px;display:block}
+.nav{display:flex;gap:16px;flex-wrap:wrap}
+.nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
+.nav a:hover{color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:32px 16px 56px}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:20px}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--ink)}
+h1{color:var(--ink);font-size:clamp(28px,5vw,38px);line-height:1.15;font-weight:800;margin:0 0 14px;letter-spacing:-.01em;overflow-wrap:anywhere}
+h2{color:var(--ink);font-size:24px;font-weight:700;margin:44px 0 12px;line-height:1.25}
+h3{color:var(--ink);font-size:18px;font-weight:700;margin:24px 0 8px}
+p{margin:0 0 16px}
+.lead{font-size:19px;color:var(--ink)}
+.meta{font-size:14px;color:var(--muted);margin-bottom:24px}
+.tldr{background:var(--bg-2);border:1px solid var(--border);border-radius:14px;padding:18px 20px;margin:24px 0}
+.tldr h2{margin:0 0 10px;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent-2)}
+.tldr ul{margin:0;padding-left:20px}
+ul,ol{padding-left:22px;margin:0 0 16px}
+li{margin:6px 0}
+li::marker{color:var(--accent-2)}
+kbd{font-family:'JetBrains Mono',monospace;font-size:.86em;background:var(--bg-2);border:1px solid var(--border);border-radius:6px;padding:1px 6px;color:var(--ink)}
+pre{background:var(--bg-1);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:12px;padding:16px 18px;overflow-x:auto;font-family:'JetBrains Mono',monospace;font-size:14.5px;line-height:1.55;color:var(--ink);white-space:pre-wrap;word-break:break-word;margin:16px 0}
+.table-wrap{overflow-x:auto;margin:16px 0;border:1px solid var(--border);border-radius:12px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:15.5px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+th{background:var(--bg-2);color:var(--ink);font-weight:700}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--ink);font-weight:600}
+.note{border-left:3px solid var(--good);background:var(--bg-1);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:16px}
+.warn{border-left-color:var(--accent-2)}
+.faq-item{border:1px solid var(--border);border-radius:12px;background:var(--bg-1);padding:14px 18px;margin:10px 0}
+.faq-item h3{margin:0 0 8px;font-size:17px}
+.faq-item p{margin:0;font-size:16px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-secondary{border:1px solid var(--accent-2);color:var(--accent-2)}
+.author{margin-top:40px;padding-top:20px;border-top:1px solid var(--border);font-size:14px;color:var(--muted)}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+@media (max-width:480px){h2{font-size:21px}.lead{font-size:18px}body{font-size:17px}}
+/* Halloween (html.hw): та же палитра, что на главной, чате и в кабинете */
+html.hw{--bg:#0C0A0E;--bg-1:#140F13;--bg-2:#1C1518;--border:#2E201C;--ink:#FBF5EE;--text:#D9CFC8;--muted:#9A8A86;--dim:#6E5B58;--accent:#FF7A1A;--accent-2:#FFB347}
+/* New Year (html.ny): та же палитра, что на главной, чате и в кабинете */
+html.ny{--bg:#070B19;--bg-1:#0C1226;--bg-2:#121A33;--border:#223055;--ink:#F4F7FF;--text:#C9D3EC;--muted:#8D98BD;--dim:#5F6B92;--accent:#21A66D;--accent-2:#F5C451}
+html.ny .badge.crm{border-color:rgba(33,166,109,.45)}html.ny .msg.me{background:rgba(33,166,109,.18);border-color:rgba(33,166,109,.45)}
+html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:rgba(255,122,26,.18);border-color:rgba(255,122,26,.45)}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-in">
+    <a class="brand" href="https://aii-crm.com/tr/" aria-label="Kai — ana sayfa">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M39.21 19.58A15.84 15.84 0 1 1 23.5 8.17" fill="none" stroke="var(--accent)" stroke-width="6.72" stroke-linecap="round"/><circle cx="33.12" cy="11.44" r="3.36" fill="var(--accent-2)"/></svg>
+      Kai
+    </a>
+    <nav class="nav" aria-label="Gezinme">
+      <a href="https://aii-crm.com/tr/">Web sitesi</a>
+      <a href="https://t.me/aiicrm_bot">Telegram botu</a>
+      <a href="https://aii-crm.com/guides/en/connect-pipedrive-to-chatgpt-copilot-claude.html" hreflang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<nav class="crumbs" aria-label="Sayfa yolu">
+  <a href="https://aii-crm.com/tr/">Kai</a> › <a href="https://aii-crm.com/guides/tr/">Rehberler</a> › Pipedrive ile ChatGPT, Copilot, Claude
+</nav>
+
+<h1>Pipedrive'ı ChatGPT, Copilot ve Claude'a bağlama: 2026 rehberi</h1>
+<p class="meta">Güncellendi: 25 Kasım 2026 · Kai Ekibi · 6 dk okuma</p>
+
+<p class="lead">30 Haziran 2026'dan beri Pipedrive'ın resmi bir MCP sunucusu var: ChatGPT ve Claude'u OAuth üzerinden canlı CRM verilerine bağlar, üstelik her Pipedrive planında. Microsoft Copilot için Pipedrive'ın hazırladığı bir bağlayıcı yok, ama Copilot Studio üzerinden iki yol var. Hepsinin ortak bir sınırı var: resmi araçlar satış hunilerini ve aşamaları okur ama oluşturmaz, özel alan da oluşturmaz. Bu kısmı Kai üstlenir.</p>
+
+<section class="tldr" aria-label="Kısaca">
+  <h2>Kısaca</h2>
+  <ul>
+    <li>ChatGPT: geliştirici modunda <code>https://mcp.pipedrive.ai/mcp</code> adresiyle bir eklenti oluştur. ChatGPT Pro, Business, Enterprise ya da Edu planı gerekir.</li>
+    <li>Claude: <kbd>Customize</kbd> → <kbd>Connectors</kbd> → Pipedrive → <kbd>Connect</kbd>.</li>
+    <li>Copilot: Copilot Studio'da ya Microsoft'un Pipedrive bağlayıcısını (API anahtarı, 6 eylem) ya da araç olarak bir MCP sunucusunu ekle.</li>
+    <li>MCP kayıtlarla çalışır: fırsatlar, kişiler, kuruluşlar, lead'ler, aktiviteler, notlar, ürünler, e-postalar. Yapıyı ise yalnızca okur.</li>
+    <li>Kai yapıyı bir sohbet mesajıyla kurar: satış hunileri, aşamalar, alanlar, otomasyonlar. Ayda €29'dan başlar, 3 günlük deneme.</li>
+  </ul>
+</section>
+
+<h2>Dört yol tek bakışta</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Yol</th><th>Bakımı kim yapar</th><th>Asistan ne yapar</th><th>Ne gerekir</th></tr></thead>
+  <tbody>
+    <tr><td>ChatGPT ve Pipedrive MCP</td><td>Pipedrive</td><td>Fırsatları, kişileri, kuruluşları, lead'leri, aktiviteleri ve notları bulur, oluşturur ve günceller</td><td>ChatGPT Pro, Business, Enterprise ya da Edu planı ve geliştirici modu</td></tr>
+    <tr><td>Claude ve Pipedrive bağlayıcısı</td><td>Pipedrive</td><td>Aynı araçlar</td><td>Claude'da bağlayıcı kullanma izni</td></tr>
+    <tr><td>Microsoft Copilot Studio</td><td>Microsoft (bağlayıcı) ya da sen (araç olarak MCP)</td><td>Bağlayıcı: fırsatlar ve aktiviteler üzerinde 6 eylem</td><td>Copilot Studio'da bir ajan; bağlayıcı Premium sınıfındadır ve Pipedrive API anahtarıyla oturum açar</td></tr>
+    <tr><td>Kai</td><td>Kai</td><td>Satış hunilerini, aşamaları, alanları ve olay otomasyonlarını kurar; fırsatları ve aktiviteleri yönetir</td><td>Telegram'da ya da tarayıcıda bir Kai hesabı; ayda €29'dan başlar</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Pipedrive'ı ChatGPT'ye nasıl bağlarsın</h2>
+<ol>
+  <li>ChatGPT planını kontrol et: Pipedrive için Pro, Business, Enterprise ya da Edu gerekir.</li>
+  <li>ChatGPT'de <kbd>Security and login</kbd> bölümünü aç ve <kbd>Developer mode</kbd> seçeneğini etkinleştir.</li>
+  <li><kbd>Plugins</kbd> bölümüne git, "+" düğmesine bas ve bir eklenti oluştur: adını Pipedrive MCP koy ve <code>https://mcp.pipedrive.ai/mcp</code> adresini <kbd>Connection</kbd> alanına yapıştır.</li>
+  <li>ChatGPT seni Pipedrive'a yönlendirir. İstenen izinleri incele ve <kbd>Allow and install</kbd> düğmesine bas.</li>
+  <li>Sohbete başlamadan önce Pipedrive MCP eklentisini sohbete ekle.</li>
+</ol>
+<p>Adımlar <a href="https://support.pipedrive.com/en/article/mcp-chatgpt">Pipedrive'ın ChatGPT talimatlarına</a> göredir (4 Kasım 2026'da güncellendi). Ayrıca Pipedrive hesabında uygulama yükleme yetkin olmalı. Pipedrive, <a href="https://www.pipedrive.com/en/features/mcp-server">ürün sayfasında</a> ChatGPT'nin bağlayıcı dizininde de listelendiğini ve sunucuyu elle kurmaya gerek olmadığını söylüyor; bu yüzden önce oraya bak.</p>
+
+<h2>Pipedrive'ı Claude'a nasıl bağlarsın</h2>
+<ol>
+  <li>Claude'da <kbd>Customize</kbd> bölümünü aç ve <kbd>Connectors</kbd> seçeneğini seç.</li>
+  <li>Pipedrive'ı bul ve <kbd>Connect</kbd> düğmesine bas.</li>
+  <li>İsterse Pipedrive'a giriş yap, izinleri incele ve <kbd>Allow and install</kbd> düğmesine bas.</li>
+  <li>Yeni bir sohbet aç ve Pipedrive'ın açık olduğundan emin ol.</li>
+</ol>
+<p>Kaynak: <a href="https://support.pipedrive.com/en/article/mcp-claude">Pipedrive'ın Claude talimatları</a>. Oradan faydalı bir ayrıntı: Claude varsayılan olarak her Pipedrive aracını sohbete yüklemeyebilir; bağlayıcı ayarlarında hepsini yükleyen bir düğme var.</p>
+
+<h2>Pipedrive'ı Microsoft Copilot'a nasıl bağlarsın</h2>
+<p>Pipedrive yalnızca ChatGPT ve Claude için talimat yayımlıyor. Copilot için her iki yol da Microsoft Copilot Studio'dan geçer: orada bir ajan oluşturur ve ona araçlar verirsin.</p>
+<ul>
+  <li><strong>Microsoft'un Pipedrive bağlayıcısı.</strong> Bağlayıcıyı Microsoft yayımlar; Premium sınıfındadır ve Pipedrive API anahtarıyla oturum açar. Altı eylemi var: aktivite ekleme, fırsat ekleme, id'ye göre fırsat getirme, id'ye göre aşama getirme, fırsatın aşamasını güncelleme ve fırsatın durumunu güncelleme. Sınır, bağlantı başına 60 saniyede 100 API çağrısıdır. Ayrıntılar <a href="https://learn.microsoft.com/en-us/connectors/pipedrive/">bağlayıcı referansında</a>.</li>
+  <li><strong>Araç olarak bir MCP sunucusu.</strong> Copilot Studio bir ajanı mevcut bir MCP sunucusuna bağlayabilir; bunun için üretken orkestrasyonun (generative orchestration) açık olması gerekir. Pipedrive, sunucusunun özel MCP bağlantılarını destekleyen her asistanla <code>https://mcp.pipedrive.ai/mcp</code> adresi üzerinden çalıştığını söylüyor. Ancak yalnızca ChatGPT ve Claude'u belgeliyor; bu yüzden bu yola güvenmeden önce onu kendi verilerinde test et. Bkz. <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp">Microsoft'un Copilot Studio'da MCP rehberi</a>.</li>
+</ul>
+<div class="note warn">API anahtarı Pipedrive'da sahibinin adına işlem yapar. Anahtarı, yalnızca ajanın ihtiyaç duyduğu yetkilere sahip bir kullanıcı için oluştur ve sohbetlere ya da belgelere yapıştırma.</div>
+
+<h2>Pipedrive MCP neleri yapabilir, neleri yapamaz</h2>
+<p><a href="https://support.pipedrive.com/en/article/mcp-tools">Resmi araç listesi</a> (4 Kasım 2026'da güncellendi) şunları kapsar:</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Kapsam</th><th>Asistan ne yapabilir</th></tr></thead>
+  <tbody>
+    <tr><td>Fırsatlar, kişiler, kuruluşlar, lead'ler, ürünler</td><td>Listeleme, açma, oluşturma, güncelleme ve arama; lead'i fırsata dönüştürme</td></tr>
+    <tr><td>Aktiviteler ve notlar</td><td>Listeleme, açma, oluşturma ve güncelleme</td></tr>
+    <tr><td>E-postalar</td><td>Bir fırsata, kişiye ya da kuruluşa bağlı yazışma dizilerini ve iletileri okuma; e-posta senkronizasyonu gerekir</td></tr>
+    <tr><td>Projeler</td><td>Listeleme, açma, oluşturma, güncelleme ve arama; Projects eklentisi gerekir</td></tr>
+    <tr><td>Satış hunileri ve aşamalar</td><td>Yalnızca okuma: bir satış hunisinin aşamaları ve tek bir aşamanın ayrıntıları</td></tr>
+    <tr><td>Hesap bağlamı</td><td>Yalnızca okuma: aşamalarıyla satış hunileri, özel alanlar, kullanıcılar</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Listede satış hunisi oluşturan, aşama ekleyen ya da yeniden adlandıran veya özel alan oluşturan bir araç yok. Asistan, zaten sahip olduğun yapının içinde çalışır. Bilmeye değer diğer noktalar:</p>
+<ul>
+  <li>Erişim, Pipedrive'daki yetkilerine göre belirlenir ve her işlem değişiklik günlüğüne düşer.</li>
+  <li>MCP her Pipedrive planında kullanılabilir. Kullanım, planın token limitinden düşer; ek token'lar ayrıca satılır.</li>
+  <li>Resmi olmayan üçüncü taraf Pipedrive bağlayıcıları da var. Yukarıdaki adres, bizzat Pipedrive'ın geliştirip bakımını yaptığı sunucuya götürür.</li>
+</ul>
+
+<h2>Kai nerede devreye girer</h2>
+<p>Kai bir ChatGPT eklentisi değildir. Telegram'da ve tarayıcıda çalışan, CRM'in kendisini resmi Pipedrive API'si üzerinden kuran ayrı bir asistandır:</p>
+<ul>
+  <li>satış sürecinin tarifinden aşamalarıyla birlikte bir satış hunisi oluşturur, aşama ekler, yeniden adlandırır ve siler;</li>
+  <li>fırsatlarda, kişilerde ve kuruluşlarda seçenek listeleri dahil özel alanlar oluşturur;</li>
+  <li>olay otomasyonları kurar: bir fırsat oluşturulur ya da bir aşamaya geçer, Kai de bir aktivite oluşturur ya da bildirim gönderir (Pro planından itibaren);</li>
+  <li>fırsatları, kişileri, aktiviteleri ve notları yönetir, huniyi inceler.</li>
+</ul>
+<pre>B2B satışlar için bir Pipedrive satış hunisi oluştur: Yeni lead → Nitelikli → Demo → Teklif → Pazarlık → Sözleşme. Fırsatlara sayı türünde Bütçe alanı, Web sitesi, Tavsiye, Etkinlik seçenekleriyle liste türünde Kaynak alanı ekle.</pre>
+<p>Bu yollar birbirini iyi tamamlar: Kai satış hunisini, alanları ve kuralları bir kez kurar, ChatGPT ya da Claude da sonrasında bu yapının içinde her gün fırsatlarla çalışır. Kai'de Pipedrive desteği beta aşamasında. Planlar: Start, tek CRM için ayda €29; Pro, en fazla üç CRM için €59; Max, en fazla on CRM için €119; ilk 3 gün kartsız deneme süresidir. Ayrıntılar <a href="https://aii-crm.com/guides/tr/pipedrive-ai-assistant.html">Pipedrive yapay zeka asistanı</a> rehberinde.</p>
+
+<h2>FAQ</h2>
+<div class="faq">
+  <div class="faq-item">
+    <h3>ChatGPT Pipedrive'a bağlanabilir mi?</h3>
+    <p>Evet. 30 Haziran 2026'dan beri Pipedrive'ın resmi bir MCP sunucusu var. ChatGPT'de onu https://mcp.pipedrive.ai/mcp adresiyle eklenti olarak eklersin; Pipedrive, ChatGPT Pro, Business, Enterprise ya da Edu planı şart koşuyor.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Microsoft Copilot için resmi bir Pipedrive bağlayıcısı var mı?</h3>
+    <p>Pipedrive'ın kendisi böyle bir bağlayıcı yayımlamıyor. Microsoft'un Copilot Studio için altı eylemli kendi Pipedrive bağlayıcısı var; Copilot Studio ayrıca bir MCP sunucusunu araç olarak bağlayabilir.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Pipedrive MCP ek ücretli mi?</h3>
+    <p>Her Pipedrive planında kullanılabilir. Kullanım, planının token limitinden düşer; ek token'lar ayrıca satılır.</p>
+  </div>
+  <div class="faq-item">
+    <h3>ChatGPT ya da Claude Pipedrive'da satış hunisi ve özel alan oluşturabilir mi?</h3>
+    <p>Resmi MCP üzerinden hayır: araçları satış hunilerini, aşamaları ve alanları okur ama oluşturmaz. Kai ise satış hunilerini, aşamaları ve alanları bir sohbet mesajıyla Pipedrive API'si üzerinden oluşturur.</p>
+  </div>
+</div>
+
+<h2>Kaynaklar</h2>
+<ul>
+  <li><a href="https://www.pipedrive.com/en/features/mcp-server">Pipedrive MCP server</a>, ürün sayfası.</li>
+  <li><a href="https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants">Pipedrive launches native MCP server</a>, 30 Haziran 2026 tarihli basın bülteni.</li>
+  <li>Pipedrive Bilgi Bankası: <a href="https://support.pipedrive.com/en/article/mcp-chatgpt">ChatGPT için MCP</a>, <a href="https://support.pipedrive.com/en/article/mcp-claude">Claude için MCP</a>, <a href="https://support.pipedrive.com/en/article/mcp-tools">MCP araçları</a>; 4 Kasım 2026'da güncellendi.</li>
+  <li>Microsoft Learn: <a href="https://learn.microsoft.com/en-us/connectors/pipedrive/">Pipedrive bağlayıcısı</a> ve <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp">Copilot Studio'da MCP</a>.</li>
+</ul>
+<p>25 Kasım 2026'da kontrol edildi. Pipedrive MCP'sine araç eklemeyi sürdürüyor; bu yüzden bir sınıra göre plan yapmadan önce araç listesini aç ve o sınırı doğrula.</p>
+
+<h2>Sırada ne var</h2>
+<p>Pipedrive'da yapı zaten hazırsa ChatGPT'yi ya da Claude'u yukarıdaki adımlarla bağla. Satış hunisi ve alanlar henüz kurulmadıysa Kai ile başla: bağlantıdan kurulum bir dakika sürer.</p>
+<div class="cta">
+  <a class="btn btn-primary" href="https://app.aii-crm.com/install/pipedrive">Kai'yi Pipedrive'a kur</a>
+  <a class="btn btn-secondary" href="https://app.aii-crm.com/chat?lang=en">Web sohbetini aç</a>
+</div>
+
+<p class="author">Yazar: Kai Ekibi · Güncellendi: <time datetime="2026-11-25">25 Kasım 2026</time> · Üçüncü taraf özellikleri, kontrol tarihi itibarıyla sağlayıcıların belgelerine göre anlatılmıştır.</p>
+</article>
+</main>
+
+<footer>
+  © 2026 Kai · <a href="https://aii-crm.com/tr/">Ana sayfa</a> · <a href="https://aii-crm.com/privacy-tr.html">Gizlilik</a> · <a href="https://aii-crm.com/terms-tr.html">Koşullar</a> · <a href="https://aii-crm.com/guides/en/connect-pipedrive-to-chatgpt-copilot-claude.html">İngilizce sürüm</a>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://aii-crm.com/guides/tr/connect-pipedrive-to-chatgpt-copilot-claude.html#article",
+      "headline": "Pipedrive'ı ChatGPT, Copilot ve Claude'a bağlama: 2026 rehberi",
+      "description": "Pipedrive'ı yapay zekaya bağlamanın dört yolu: ChatGPT ve Claude için resmi MCP sunucusu, Microsoft Copilot Studio; huniler, alanlar, otomasyonlar için Kai.",
+      "inLanguage": "tr",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "mainEntityOfPage": "https://aii-crm.com/guides/tr/connect-pipedrive-to-chatgpt-copilot-claude.html",
+      "image": "https://aii-crm.com/og-image-v5.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Kai",
+        "url": "https://aii-crm.com/tr/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kai",
+        "url": "https://aii-crm.com/tr/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ChatGPT Pipedrive'a bağlanabilir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. 30 Haziran 2026'dan beri Pipedrive'ın resmi bir MCP sunucusu var. ChatGPT'de onu https://mcp.pipedrive.ai/mcp adresiyle eklenti olarak eklersin; Pipedrive, ChatGPT Pro, Business, Enterprise ya da Edu planı şart koşuyor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Microsoft Copilot için resmi bir Pipedrive bağlayıcısı var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pipedrive'ın kendisi böyle bir bağlayıcı yayımlamıyor. Microsoft'un Copilot Studio için altı eylemli kendi Pipedrive bağlayıcısı var; Copilot Studio ayrıca bir MCP sunucusunu araç olarak bağlayabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pipedrive MCP ek ücretli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Her Pipedrive planında kullanılabilir. Kullanım, planının token limitinden düşer; ek token'lar ayrıca satılır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ChatGPT ya da Claude Pipedrive'da satış hunisi ve özel alan oluşturabilir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Resmi MCP üzerinden hayır: araçları satış hunilerini, aşamaları ve alanları okur ama oluşturmaz. Kai ise satış hunilerini, aşamaları ve alanları bir sohbet mesajıyla Pipedrive API'si üzerinden oluşturur."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kai",
+          "item": "https://aii-crm.com/tr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rehberler",
+          "item": "https://aii-crm.com/guides/tr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pipedrive'ı ChatGPT, Copilot ve Claude'a bağlama: 2026 rehberi",
+          "item": "https://aii-crm.com/guides/tr/connect-pipedrive-to-chatgpt-copilot-claude.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/kai-site.js" defer></script>
+</body>
+</html>

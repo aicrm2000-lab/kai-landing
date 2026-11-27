@@ -54,9 +54,12 @@ META_KEYS = {("name", "description"), ("name", "keywords"), ("name", "twitter:ti
              ("property", "og:title"), ("property", "og:description")}
 LD_KEYS = {"headline", "description", "name", "text", "alternativeName"}
 SKIP_EXACT = {"Kai", "Kai Team", "RU", "EN", "amoCRM", "Kommo", "Bitrix24", "@aiicrm_bot", "Telegram", "OAuth", "API", "FAQ", "©",
-              "kai_vid", "kai_lang", "kai_cookie_consent", "→", "…", "Kai CRM", "Tsikhan Varabyou"}
+              "kai_vid", "kai_lang", "kai_cookie_consent", "→", "…", "Kai CRM", "Tsikhan Varabyou",
+              # названия тарифов Kommo и продуктов в ячейках таблиц — не переводятся
+              "Base", "Advanced", "Pro", "Enterprise", "Pipedrive", "ChatGPT", "Claude", "Microsoft Copilot Studio"}
 TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
+PX_RE = re.compile(r"\{\{px:[a-z0-9_]+\}\}")   # метки цен: число подставляет price_tokens.render при сборке страницы
 
 
 # ---------------------------------------------------------------- дерево со смещениями
@@ -127,7 +130,7 @@ def _plain(text: str) -> str:
 
 
 def _worth(text: str) -> bool:
-    p = _plain(text)
+    p = _plain(PX_RE.sub("", text))   # метка цены сама по себе не текст: ячейка «${{px:…}}» в перевод не идёт
     if not p or p in SKIP_EXACT:
         return False
     return re.search(r"[^\W\d_]", p) is not None
@@ -232,6 +235,9 @@ class Dict:
             self.missing.append(en)
             return en
         if WS_RE.sub("", "".join(TAG_RE.findall(v))) != WS_RE.sub("", "".join(TAG_RE.findall(en))) or sorted(re.findall(r"\d+", v)) != sorted(re.findall(r"\d+", en)):
+            self.rejected.append(en)
+            return en
+        if sorted(PX_RE.findall(v)) != sorted(PX_RE.findall(en)):   # метки цен {{px:…}} — те же и столько же
             self.rejected.append(en)
             return en
         return v
@@ -622,11 +628,14 @@ def build(code: str) -> None:
     s = lang_slug(code)
     out_dir = os.path.join(HERE, "guides", s)
     os.makedirs(out_dir, exist_ok=True)
+    import price_tokens
     for g in guides:
         h = translate_html(prep_guide_en(g["html_en"], g["slug"]), d, code)
         h = relink_guide(h, g["slug"], code)
+        h = price_tokens.render(h, code)   # цены и пересчёт по курсу — числами в формате языка
         io.open(os.path.join(out_dir, f"{g['slug']}.html"), "w", encoding="utf-8", newline="\n").write(h)
-    io.open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8", newline="\n").write(build_guides.index_page(code, guides, d))
+    io.open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8", newline="\n").write(
+        price_tokens.render(build_guides.index_page(code, guides, d), code))
     os.makedirs(os.path.join(HERE, "cases", s), exist_ok=True)
     io.open(os.path.join(HERE, "cases", s, "index.html"), "w", encoding="utf-8", newline="\n").write(build_cases.page(code, d))
     dp = load_dict(code, policies=True)
@@ -677,6 +686,8 @@ if __name__ == "__main__":
         ok = all([check(c, only) for c in (codes or available_langs())])
         sys.exit(0 if ok else 1)
     elif cmd == "build":
+        import safe_io
+        safe_io.install()
         build_all(codes)
     else:
         print(__doc__)

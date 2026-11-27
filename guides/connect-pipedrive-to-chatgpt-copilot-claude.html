@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var h=document.documentElement,q=new URLSearchParams(location.search),d=new Date(),m=d.getMonth(),n=d.getDate(),dm=/(^|[.])aii-crm[.]com$/.test(location.hostname)?';domain=aii-crm.com':'',act=null,apr=-1;[['hw',(m===9&&n>=25)||(m===10&&n<=2)],['ny',(m===11&&n>=20)||(m===0&&n<=10)]].forEach(function(s){var k=s[0],season=s[1],on=season,st=null,p=q.get(k),pr=season?1:0;try{st=localStorage.getItem('kai_'+k);}catch(e){}try{var ck=document.cookie.match(new RegExp('(?:^|; )kai_'+k+'=([01])'));if(ck)st=ck[1];if(st==='0'||st==='1'){document.cookie='kai_'+k+'='+st+';max-age=31536000;path=/;SameSite=Lax'+dm;if(ck)localStorage.setItem('kai_'+k,st);}}catch(e){}if(st==='0')on=false;else if(st==='1')on=true;if(p==='1'){on=true;pr=2;}else if(p==='0')on=false;if(on&&(!act||pr>apr)){act=k;apr=pr;}});if(act)h.classList.add(act);}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Как подключить Pipedrive к ChatGPT, Copilot и Claude: гайд 2026 | Kai</title>
+<meta name="description" content="Четыре способа подключить Pipedrive к ИИ: официальный MCP-сервер для ChatGPT и Claude, Microsoft Copilot Studio и Kai для воронок, полей и автоматизаций.">
+<meta name="keywords" content="подключить Pipedrive к ChatGPT, Pipedrive Copilot, Pipedrive Claude, Pipedrive MCP, ИИ для Pipedrive, Pipedrive ИИ-ассистент">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Команда Kai">
+<link rel="canonical" href="https://aii-crm.com/guides/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="ru" href="https://aii-crm.com/guides/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="en" href="https://aii-crm.com/guides/en/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="de" href="https://aii-crm.com/guides/de/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="fr" href="https://aii-crm.com/guides/fr/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="es" href="https://aii-crm.com/guides/es/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="pl" href="https://aii-crm.com/guides/pl/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="pt" href="https://aii-crm.com/guides/pt/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="it" href="https://aii-crm.com/guides/it/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="tr" href="https://aii-crm.com/guides/tr/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="be" href="https://aii-crm.com/guides/by/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="uk" href="https://aii-crm.com/guides/ua/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="ro" href="https://aii-crm.com/guides/ro/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<link rel="alternate" hreflang="x-default" href="https://aii-crm.com/guides/en/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Kai">
+<meta property="og:url" content="https://aii-crm.com/guides/connect-pipedrive-to-chatgpt-copilot-claude.html">
+<meta property="og:title" content="Как подключить Pipedrive к ChatGPT, Copilot и Claude: гайд 2026">
+<meta property="og:description" content="Четыре способа подключить Pipedrive к ИИ: официальный MCP-сервер для ChatGPT и Claude, Microsoft Copilot Studio и Kai для воронок, полей и автоматизаций.">
+<meta property="og:image" content="https://aii-crm.com/og-image-v5.png">
+<meta property="article:published_time" content="2026-11-25">
+<meta property="article:modified_time" content="2026-11-25">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Как подключить Pipedrive к ChatGPT, Copilot и Claude: гайд 2026">
+<meta name="twitter:description" content="Четыре способа подключить Pipedrive к ИИ: официальный MCP-сервер для ChatGPT и Claude, Microsoft Copilot Studio и Kai для воронок, полей и автоматизаций.">
+<meta name="twitter:image" content="https://aii-crm.com/og-image-v5.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0A14;--bg-1:#100E20;--bg-2:#171332;--border:#241D45;--ink:#F4F2FF;--text:#CBC5E4;--muted:#8B83AC;--accent:#7C5CFF;--accent-2:#A78BFA;--good:#43E0A0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17.5px;line-height:1.65;overflow-x:hidden}
+a{color:var(--accent-2)}
+.header{border-bottom:1px solid var(--border);background:var(--bg-1)}
+.header-in{max-width:760px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:18px}
+.brand svg{width:28px;height:28px;display:block}
+.nav{display:flex;gap:16px;flex-wrap:wrap}
+.nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
+.nav a:hover{color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:32px 16px 56px}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:20px}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--ink)}
+h1{color:var(--ink);font-size:clamp(28px,5vw,38px);line-height:1.15;font-weight:800;margin:0 0 14px;letter-spacing:-.01em;overflow-wrap:anywhere}
+h2{color:var(--ink);font-size:24px;font-weight:700;margin:44px 0 12px;line-height:1.25}
+h3{color:var(--ink);font-size:18px;font-weight:700;margin:24px 0 8px}
+p{margin:0 0 16px}
+.lead{font-size:19px;color:var(--ink)}
+.meta{font-size:14px;color:var(--muted);margin-bottom:24px}
+.tldr{background:var(--bg-2);border:1px solid var(--border);border-radius:14px;padding:18px 20px;margin:24px 0}
+.tldr h2{margin:0 0 10px;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent-2)}
+.tldr ul{margin:0;padding-left:20px}
+ul,ol{padding-left:22px;margin:0 0 16px}
+li{margin:6px 0}
+li::marker{color:var(--accent-2)}
+kbd{font-family:'JetBrains Mono',monospace;font-size:.86em;background:var(--bg-2);border:1px solid var(--border);border-radius:6px;padding:1px 6px;color:var(--ink)}
+pre{background:var(--bg-1);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:12px;padding:16px 18px;overflow-x:auto;font-family:'JetBrains Mono',monospace;font-size:14.5px;line-height:1.55;color:var(--ink);white-space:pre-wrap;word-break:break-word;margin:16px 0}
+.table-wrap{overflow-x:auto;margin:16px 0;border:1px solid var(--border);border-radius:12px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:15.5px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+th{background:var(--bg-2);color:var(--ink);font-weight:700}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--ink);font-weight:600}
+.note{border-left:3px solid var(--good);background:var(--bg-1);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:16px}
+.warn{border-left-color:var(--accent-2)}
+.faq-item{border:1px solid var(--border);border-radius:12px;background:var(--bg-1);padding:14px 18px;margin:10px 0}
+.faq-item h3{margin:0 0 8px;font-size:17px}
+.faq-item p{margin:0;font-size:16px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-secondary{border:1px solid var(--accent-2);color:var(--accent-2)}
+.author{margin-top:40px;padding-top:20px;border-top:1px solid var(--border);font-size:14px;color:var(--muted)}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+@media (max-width:480px){h2{font-size:21px}.lead{font-size:18px}body{font-size:17px}}
+/* Halloween (html.hw): та же палитра, что на главной, чате и в кабинете */
+html.hw{--bg:#0C0A0E;--bg-1:#140F13;--bg-2:#1C1518;--border:#2E201C;--ink:#FBF5EE;--text:#D9CFC8;--muted:#9A8A86;--dim:#6E5B58;--accent:#FF7A1A;--accent-2:#FFB347}
+/* New Year (html.ny): та же палитра, что на главной, чате и в кабинете */
+html.ny{--bg:#070B19;--bg-1:#0C1226;--bg-2:#121A33;--border:#223055;--ink:#F4F7FF;--text:#C9D3EC;--muted:#8D98BD;--dim:#5F6B92;--accent:#21A66D;--accent-2:#F5C451}
+html.ny .badge.crm{border-color:rgba(33,166,109,.45)}html.ny .msg.me{background:rgba(33,166,109,.18);border-color:rgba(33,166,109,.45)}
+html.hw .badge.crm{border-color:rgba(255,122,26,.45)}html.hw .msg.me{background:rgba(255,122,26,.18);border-color:rgba(255,122,26,.45)}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-in">
+    <a class="brand" href="https://aii-crm.com/" aria-label="Kai — на главную">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M39.21 19.58A15.84 15.84 0 1 1 23.5 8.17" fill="none" stroke="var(--accent)" stroke-width="6.72" stroke-linecap="round"/><circle cx="33.12" cy="11.44" r="3.36" fill="var(--accent-2)"/></svg>
+      Kai
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="https://aii-crm.com/">Сайт</a>
+      <a href="https://t.me/aiicrm_bot">Telegram-бот</a>
+      <a href="https://aii-crm.com/guides/en/connect-pipedrive-to-chatgpt-copilot-claude.html" hreflang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<nav class="crumbs" aria-label="Хлебные крошки">
+  <a href="https://aii-crm.com/">Kai</a> › <a href="https://aii-crm.com/guides/">Гайды</a> › Pipedrive и ChatGPT, Copilot, Claude
+</nav>
+
+<h1>Как подключить Pipedrive к ChatGPT, Copilot и Claude: гайд 2026</h1>
+<p class="meta">Обновлено 25 ноября 2026 · Команда Kai · 6 минут чтения</p>
+
+<p class="lead">С 30 июня 2026 года у Pipedrive есть официальный MCP-сервер: он подключает ChatGPT и Claude к живым данным CRM через OAuth, на любом тарифе Pipedrive. Для Microsoft Copilot коннектора от самого Pipedrive нет, но есть два пути через Copilot Studio. У всех способов общее ограничение: официальные инструменты читают воронки и этапы, но не создают их и не создают свои поля. Эту часть закрывает Kai.</p>
+
+<section class="tldr" aria-label="Коротко">
+  <h2>Коротко</h2>
+  <ul>
+    <li>ChatGPT: в режиме разработчика создай плагин с адресом <code>https://mcp.pipedrive.ai/mcp</code>. Нужен тариф ChatGPT Pro, Business, Enterprise или Edu.</li>
+    <li>Claude: <kbd>Customize</kbd> → <kbd>Connectors</kbd> → Pipedrive → <kbd>Connect</kbd>.</li>
+    <li>Copilot: в Copilot Studio подключи либо коннектор Pipedrive от Microsoft (API-ключ, 6 действий), либо MCP-сервер как инструмент.</li>
+    <li>MCP работает с записями: сделки, контакты, организации, лиды, задачи, заметки, товары, письма. Структуру он только читает.</li>
+    <li>Kai собирает структуру по сообщению в чате: воронки, этапы, поля, автоматизации. От €29 в месяц, 3 дня триала.</li>
+  </ul>
+</section>
+
+<h2>Четыре способа: коротко</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Способ</th><th>Кто поддерживает</th><th>Что делает ассистент</th><th>Что нужно</th></tr></thead>
+  <tbody>
+    <tr><td>ChatGPT и MCP Pipedrive</td><td>Pipedrive</td><td>Ищет, создаёт и меняет сделки, контакты, организации, лиды, задачи и заметки</td><td>ChatGPT Pro, Business, Enterprise или Edu и режим разработчика</td></tr>
+    <tr><td>Claude и коннектор Pipedrive</td><td>Pipedrive</td><td>Те же инструменты</td><td>Право пользоваться коннекторами в Claude</td></tr>
+    <tr><td>Microsoft Copilot Studio</td><td>Microsoft (коннектор) или ты сам (MCP как инструмент)</td><td>Коннектор: 6 действий со сделками и задачами</td><td>Агент в Copilot Studio; коннектор класса Premium, вход по API-ключу Pipedrive</td></tr>
+    <tr><td>Kai</td><td>Kai</td><td>Собирает воронки, этапы, поля и автоматизации по событиям; ведёт сделки и задачи</td><td>Аккаунт Kai в Telegram или в браузере; от €29 в месяц</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Как подключить Pipedrive к ChatGPT</h2>
+<ol>
+  <li>Проверь тариф ChatGPT: Pipedrive требует Pro, Business, Enterprise или Edu.</li>
+  <li>В ChatGPT открой <kbd>Security and login</kbd> и включи <kbd>Developer mode</kbd>.</li>
+  <li>Перейди в <kbd>Plugins</kbd>, нажми «+» и создай плагин: назови его Pipedrive MCP, в поле <kbd>Connection</kbd> вставь <code>https://mcp.pipedrive.ai/mcp</code>.</li>
+  <li>ChatGPT отправит тебя в Pipedrive. Проверь запрошенные права и нажми <kbd>Allow and install</kbd>.</li>
+  <li>Перед разговором добавь плагин Pipedrive MCP в чат.</li>
+</ol>
+<p>Шаги взяты из <a href="https://support.pipedrive.com/en/article/mcp-chatgpt">инструкции Pipedrive для ChatGPT</a> (обновлена 4 ноября 2026 года). Ещё понадобится право ставить приложения в твоём аккаунте Pipedrive. На <a href="https://www.pipedrive.com/en/features/mcp-server">странице продукта</a> Pipedrive пишет, что он есть и в каталоге коннекторов ChatGPT без ручной настройки сервера, поэтому сначала загляни туда.</p>
+
+<h2>Как подключить Pipedrive к Claude</h2>
+<ol>
+  <li>В Claude открой <kbd>Customize</kbd> и выбери <kbd>Connectors</kbd>.</li>
+  <li>Найди Pipedrive и нажми <kbd>Connect</kbd>.</li>
+  <li>Войди в Pipedrive, если он попросит, проверь права и нажми <kbd>Allow and install</kbd>.</li>
+  <li>Открой новый чат и убедись, что Pipedrive включён.</li>
+</ol>
+<p>Источник: <a href="https://support.pipedrive.com/en/article/mcp-claude">инструкция Pipedrive для Claude</a>. Оттуда же полезная деталь: по умолчанию Claude может подгрузить в разговор не все инструменты Pipedrive, в настройках коннектора есть переключатель, который загружает все.</p>
+
+<h2>Как подключить Pipedrive к Microsoft Copilot</h2>
+<p>Pipedrive публикует инструкции только для ChatGPT и Claude. Для Copilot оба пути идут через Microsoft Copilot Studio, где ты собираешь агента и даёшь ему инструменты.</p>
+<ul>
+  <li><strong>Коннектор Pipedrive от Microsoft.</strong> Его выпускает Microsoft, он относится к классу Premium и входит по API-ключу Pipedrive. В нём шесть действий: добавить задачу, добавить сделку, получить сделку по номеру, получить этап по номеру, сменить этап сделки и сменить статус сделки. Ограничение: 100 вызовов API на подключение за 60 секунд. Подробности в <a href="https://learn.microsoft.com/en-us/connectors/pipedrive/">справке по коннектору</a>.</li>
+  <li><strong>MCP-сервер как инструмент.</strong> Copilot Studio умеет подключать агента к готовому MCP-серверу, для этого должна быть включена генеративная оркестрация. Pipedrive пишет, что его сервер работает с любым ассистентом, который поддерживает свои MCP-подключения, по адресу <code>https://mcp.pipedrive.ai/mcp</code>. Но описывает он только ChatGPT и Claude, поэтому проверь этот путь на своих данных, прежде чем на него рассчитывать. Смотри <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp">инструкцию Microsoft по MCP в Copilot Studio</a>.</li>
+</ul>
+<div class="note warn">API-ключ действует в Pipedrive от имени своего владельца. Создай его для пользователя с теми правами, которые нужны агенту, и не вставляй ключ в чаты и документы.</div>
+
+<h2>Что MCP Pipedrive умеет и чего не умеет</h2>
+<p><a href="https://support.pipedrive.com/en/article/mcp-tools">Официальный список инструментов</a> (обновлён 4 ноября 2026 года) охватывает:</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Область</th><th>Что может ассистент</th></tr></thead>
+  <tbody>
+    <tr><td>Сделки, контакты, организации, лиды, товары</td><td>Показать список, открыть, создать, изменить и найти; превратить лид в сделку</td></tr>
+    <tr><td>Задачи и заметки</td><td>Показать список, открыть, создать и изменить</td></tr>
+    <tr><td>Письма</td><td>Читать цепочки и письма, привязанные к сделке, контакту или организации; нужна синхронизация почты</td></tr>
+    <tr><td>Проекты</td><td>Показать список, открыть, создать, изменить и найти; нужно дополнение Projects</td></tr>
+    <tr><td>Воронки и этапы</td><td>Только чтение: этапы воронки и данные одного этапа</td></tr>
+    <tr><td>Сведения об аккаунте</td><td>Только чтение: воронки с этапами, свои поля, пользователи</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Инструментов, которые создают воронку, добавляют или переименовывают этап и создают своё поле, в списке нет. Ассистент работает внутри той структуры, которая у тебя уже есть. Что ещё стоит знать:</p>
+<ul>
+  <li>Доступ повторяет твои права в Pipedrive, а каждое действие попадает в журнал изменений.</li>
+  <li>MCP доступен на всех тарифах Pipedrive. Использование идёт в счёт лимита токенов тарифа, дополнительные токены продаются отдельно.</li>
+  <li>Есть и неофициальные сторонние коннекторы Pipedrive. Адрес выше ведёт на сервер, который делает и поддерживает сам Pipedrive.</li>
+</ul>
+
+<h2>Где здесь Kai</h2>
+<p>Kai не плагин для ChatGPT. Это отдельный ассистент в Telegram и в браузере, который настраивает саму CRM через официальный API Pipedrive:</p>
+<ul>
+  <li>создаёт воронку с этапами по описанию твоего процесса продаж, добавляет, переименовывает и удаляет этапы;</li>
+  <li>создаёт свои поля в сделках, контактах и организациях, включая списки вариантов;</li>
+  <li>настраивает автоматизации по событиям: сделка создана или перешла на этап, и Kai ставит задачу или шлёт уведомление (с тарифа Pro);</li>
+  <li>ведёт сделки, контакты, задачи и заметки и разбирает воронку.</li>
+</ul>
+<pre>Создай в Pipedrive воронку для B2B-продаж: Новый лид → Квалификация → Демо → КП → Переговоры → Договор. Добавь в сделки числовое поле «Бюджет» и список «Источник» с вариантами Сайт, Рекомендация, Выставка.</pre>
+<p>Способы хорошо сочетаются: Kai один раз собирает воронку, поля и правила, а ChatGPT или Claude потом каждый день работают со сделками в этой структуре. Поддержка Pipedrive в Kai в бете. Тарифы: Start €29 в месяц за одну CRM, Pro €59 до трёх, Max €119 до десяти; первые 3 дня — триал без карты. Подробнее в гайде <a href="https://aii-crm.com/guides/pipedrive-ai-assistant.html">ИИ-ассистент для Pipedrive</a>.</p>
+
+<h2>Частые вопросы</h2>
+<div class="faq">
+  <div class="faq-item">
+    <h3>Можно ли подключить ChatGPT к Pipedrive?</h3>
+    <p>Да. С 30 июня 2026 года у Pipedrive есть официальный MCP-сервер. В ChatGPT он добавляется как плагин с адресом https://mcp.pipedrive.ai/mcp; по условиям Pipedrive нужен тариф ChatGPT Pro, Business, Enterprise или Edu.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Есть ли официальный коннектор Pipedrive для Microsoft Copilot?</h3>
+    <p>Сам Pipedrive такой коннектор не выпускает. У Microsoft есть собственный коннектор Pipedrive для Copilot Studio с шестью действиями, а ещё Copilot Studio умеет подключать MCP-сервер как инструмент.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Нужно ли доплачивать за MCP Pipedrive?</h3>
+    <p>Он доступен на всех тарифах Pipedrive. Использование идёт в счёт лимита токенов твоего тарифа, дополнительные токены продаются отдельно.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Могут ли ChatGPT или Claude создавать воронки и поля в Pipedrive?</h3>
+    <p>Через официальный MCP нет: его инструменты читают воронки, этапы и поля, но не создают их. Kai создаёт воронки, этапы и поля по сообщению в чате через API Pipedrive.</p>
+  </div>
+</div>
+
+<h2>Источники</h2>
+<ul>
+  <li><a href="https://www.pipedrive.com/en/features/mcp-server">Pipedrive MCP server</a>, страница продукта.</li>
+  <li><a href="https://www.pipedrive.com/en/newsroom/pipedrive-launches-native-mcp-server-bringing-crm-workflows-directly-into-ai-assistants">Pipedrive launches native MCP server</a>, пресс-релиз от 30 июня 2026 года.</li>
+  <li>База знаний Pipedrive: <a href="https://support.pipedrive.com/en/article/mcp-chatgpt">MCP для ChatGPT</a>, <a href="https://support.pipedrive.com/en/article/mcp-claude">MCP для Claude</a>, <a href="https://support.pipedrive.com/en/article/mcp-tools">инструменты MCP</a>; обновлены 4 ноября 2026 года.</li>
+  <li>Microsoft Learn: <a href="https://learn.microsoft.com/en-us/connectors/pipedrive/">коннектор Pipedrive</a> и <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp">MCP в Copilot Studio</a>.</li>
+</ul>
+<p>Проверено 25 ноября 2026. Pipedrive добавляет инструменты в MCP, поэтому перед планированием открой список инструментов и сверь ограничение.</p>
+
+<h2>Что дальше</h2>
+<p>Если структура в Pipedrive уже есть, подключай ChatGPT или Claude по шагам выше. Если воронку и поля ещё предстоит собрать, начни с Kai: установка по ссылке занимает минуту.</p>
+<div class="cta">
+  <a class="btn btn-primary" href="https://app.aii-crm.com/install/pipedrive">Установить Kai в Pipedrive</a>
+  <a class="btn btn-secondary" href="https://app.aii-crm.com/chat?lang=ru">Открыть веб-чат</a>
+</div>
+
+<p class="author">Автор: команда Kai · Обновлено <time datetime="2026-11-25">25 ноября 2026</time> · Возможности сторонних сервисов описаны по их документации на дату проверки.</p>
+</article>
+</main>
+
+<footer>
+  © 2026 Kai · <a href="https://aii-crm.com/">Главная</a> · <a href="https://aii-crm.com/privacy.html">Конфиденциальность</a> · <a href="https://aii-crm.com/terms.html">Условия</a> · <a href="https://aii-crm.com/guides/en/connect-pipedrive-to-chatgpt-copilot-claude.html">English version</a>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://aii-crm.com/guides/connect-pipedrive-to-chatgpt-copilot-claude.html#article",
+      "headline": "Как подключить Pipedrive к ChatGPT, Copilot и Claude: гайд 2026",
+      "description": "Четыре способа подключить Pipedrive к ИИ: официальный MCP-сервер для ChatGPT и Claude, Microsoft Copilot Studio и Kai для воронок, полей и автоматизаций.",
+      "inLanguage": "ru",
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "mainEntityOfPage": "https://aii-crm.com/guides/connect-pipedrive-to-chatgpt-copilot-claude.html",
+      "image": "https://aii-crm.com/og-image-v5.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Kai",
+        "url": "https://aii-crm.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kai",
+        "url": "https://aii-crm.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли подключить ChatGPT к Pipedrive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. С 30 июня 2026 года у Pipedrive есть официальный MCP-сервер. В ChatGPT он добавляется как плагин с адресом https://mcp.pipedrive.ai/mcp; по условиям Pipedrive нужен тариф ChatGPT Pro, Business, Enterprise или Edu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Есть ли официальный коннектор Pipedrive для Microsoft Copilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сам Pipedrive такой коннектор не выпускает. У Microsoft есть собственный коннектор Pipedrive для Copilot Studio с шестью действиями, а ещё Copilot Studio умеет подключать MCP-сервер как инструмент."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно ли доплачивать за MCP Pipedrive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Он доступен на всех тарифах Pipedrive. Использование идёт в счёт лимита токенов твоего тарифа, дополнительные токены продаются отдельно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Могут ли ChatGPT или Claude создавать воронки и поля в Pipedrive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Через официальный MCP нет: его инструменты читают воронки, этапы и поля, но не создают их. Kai создаёт воронки, этапы и поля по сообщению в чате через API Pipedrive."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kai",
+          "item": "https://aii-crm.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Гайды",
+          "item": "https://aii-crm.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Как подключить Pipedrive к ChatGPT, Copilot и Claude: гайд 2026",
+          "item": "https://aii-crm.com/guides/connect-pipedrive-to-chatgpt-copilot-claude.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/kai-site.js" defer></script>
+</body>
+</html>

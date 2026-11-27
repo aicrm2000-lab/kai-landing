@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://aii-crm.com/"
@@ -102,7 +103,15 @@ def apply(quiet: bool = False) -> int:
         if m.get("description"):
             h = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda x: x.group(1) + esc(m["description"]) + x.group(2), h, count=1)
         if h != h0:
-            io.open(fp, "w", encoding="utf-8", newline="\n").write(h)
+            for attempt in range(5):   # только что собранный файл Windows иногда ещё держит: OSError, через полсекунды проходит
+                try:
+                    with io.open(fp, "w", encoding="utf-8", newline="\n") as f:
+                        f.write(h)
+                    break
+                except OSError:
+                    if attempt == 4:
+                        raise
+                    time.sleep(0.5)
             n += 1
     if not quiet:
         print(f"seo_meta: short title/description applied to {n} pages")

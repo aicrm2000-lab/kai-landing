@@ -1,0 +1,10 @@
+{
+ "date": "2026-11-25",
+ "source": "https://www.cbr.ru/scripts/XML_daily.asp",
+ "page": "https://www.cbr.ru/currency_base/daily/",
+ "rub_per": {
+  "USD": 82.1664,
+  "EUR": 89.8818
+ },
+ "fetched": "2026-11-25"
+}

@@ -106,17 +106,23 @@ html.hw .badge.crm{{border-color:rgba(255,122,26,.45)}}html.hw .msg.me{{backgrou
 
 
 def main() -> None:
+    import safe_io
+    safe_io.install()   # запись страниц с повтором: Windows иногда держит только что переписанный файл
     import site_dates
     site_dates.lastmods()   # даты правок — до пересборки, иначе свежесгенерированные файлы выглядят изменёнными
     guides = json.load(io.open(os.path.join(HERE, "guides.json"), encoding="utf-8"))
     os.makedirs(os.path.join(HERE, "guides", "en"), exist_ok=True)
     import i18n_pages
+    import fx_rates
+    import price_tokens
+    fx_rates.refresh()   # курс Банка России для пересчёта рублёвых цен: старше 30 дней — обновить, нет сети — прежний
+    px = price_tokens.render   # метки {{px:…}} → цены из prices.json и пересчёт по курсу, в формате языка
     for g in guides:   # hreflang на все 12 языков и в русской, и в английской версии
         hl = i18n_pages.guide_path(g["slug"])
-        io.open(os.path.join(HERE, "guides", f"{g['slug']}.html"), "w", encoding="utf-8", newline="\n").write(i18n_pages.set_hreflang(g["html_ru"], hl))
-        io.open(os.path.join(HERE, "guides", "en", f"{g['slug']}.html"), "w", encoding="utf-8", newline="\n").write(i18n_pages.set_hreflang(g["html_en"], hl))
-    io.open(os.path.join(HERE, "guides", "index.html"), "w", encoding="utf-8", newline="\n").write(index_page("ru", guides))
-    io.open(os.path.join(HERE, "guides", "en", "index.html"), "w", encoding="utf-8", newline="\n").write(index_page("en", guides))
+        io.open(os.path.join(HERE, "guides", f"{g['slug']}.html"), "w", encoding="utf-8", newline="\n").write(px(i18n_pages.set_hreflang(g["html_ru"], hl), "ru"))
+        io.open(os.path.join(HERE, "guides", "en", f"{g['slug']}.html"), "w", encoding="utf-8", newline="\n").write(px(i18n_pages.set_hreflang(g["html_en"], hl), "en"))
+    io.open(os.path.join(HERE, "guides", "index.html"), "w", encoding="utf-8", newline="\n").write(px(index_page("ru", guides), "ru"))
+    io.open(os.path.join(HERE, "guides", "en", "index.html"), "w", encoding="utf-8", newline="\n").write(px(index_page("en", guides), "en"))
     langs = i18n_pages.build_all()   # guides/<lang>/, cases/<lang>/, политики -<lang> для языков со словарём i18n/pages/<lang>.json
     # sitemap: главная, /en/, политики, гайды
     urls = [("", "1.0", "weekly"), ("en/", "0.9", "weekly")] + [(i18n_pages.home_path(c), "0.9", "weekly") for c in i18n_pages.LANGS]   # by/, ua/ — окончания стран
@@ -136,6 +142,9 @@ def main() -> None:
     seo_meta.apply()
     import site_script   # учёт посещений: kai-site.js на всех страницах гайдов и кейсов (баннер cookie, события, заходы)
     print(f"site_script: kai-site.js подключён к {site_script.apply()} страницам")
+    warn = price_tokens.stale()   # цены сторонних сервисов сверяем с источниками раз в год (PRICES.md)
+    if warn:
+        print("\n" + "!" * 100 + "\n" + warn + "\n" + "!" * 100)
 
 
 if __name__ == "__main__":
