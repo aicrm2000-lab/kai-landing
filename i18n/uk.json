@@ -634,7 +634,8 @@
   "Yes, in beta, from the Start plan. Connect with the install link from Pipedrive, the “Sign in with Pipedrive” button in the bot or a personal API token. Kai sets up pipelines, stages and fields, manages deals, people, organizations, activities and notes and reviews the funnel. Automations on Pipedrive events work from the Pro plan.": "Так, у беті й з тарифу Start. Підключення — за посиланням для встановлення з Pipedrive, кнопкою «Увійти через Pipedrive» у боті або особистим API-токеном. Kai налаштовує воронки, етапи й поля, веде угоди, контакти, організації, задачі й нотатки та розбирає воронку. Автоматизації за подіями Pipedrive працюють з тарифу Pro.",
   "Yes, in beta, from the Start plan. Connect with the “Sign in with HubSpot” button in the bot or the install link, with no keys or JSON. Kai sets up pipelines, stages and properties, manages deals, contacts, companies, tasks and notes and reviews the funnel. Automations on HubSpot events work from the Pro plan.": "Так, у беті й з тарифу Start. Підключення — кнопкою «Увійти через HubSpot» у боті або за посиланням для встановлення, без ключів і JSON. Kai налаштовує воронки, етапи й поля, веде угоди, контакти, компанії, задачі й нотатки та розбирає воронку. Автоматизації за подіями HubSpot працюють з тарифу Pro.",
   "Set up a <span class='a'>CRM</span><br>your team will use": "Налаштуй <span class='a'>CRM</span>,<br>якою користуються",
-  "Kai is an AI assistant that fits the CRM to your process: it asks about your business, shows a&nbsp;plan before any change and creates the pipelines, fields and automations itself. Then it checks how the CRM is actually used: where deals are stuck and which fields nobody fills&nbsp;in. In Telegram or right in your&nbsp;browser.": "Kai — ШІ-асистент, який налаштовує CRM під&nbsp;твій процес: розпитує про&nbsp;бізнес, показує план до&nbsp;змін і&nbsp;сам створює воронки, поля й&nbsp;автоматизації. А&nbsp;потім перевіряє, як&nbsp;нею користуються: де угоди застрягли і&nbsp;які поля ніхто не&nbsp;заповнює. У&nbsp;Telegram або прямо в&nbsp;браузері."
+  "Kai is an AI assistant that fits the CRM to your process: it asks about your business, shows a&nbsp;plan before any change and creates the pipelines, fields and automations itself. Then it checks how the CRM is actually used: where deals are stuck and which fields nobody fills&nbsp;in. In Telegram or right in your&nbsp;browser.": "Kai — ШІ-асистент, який налаштовує CRM під&nbsp;твій процес: розпитує про&nbsp;бізнес, показує план до&nbsp;змін і&nbsp;сам створює воронки, поля й&nbsp;автоматизації. А&nbsp;потім перевіряє, як&nbsp;нею користуються: де угоди застрягли і&nbsp;які поля ніхто не&nbsp;заповнює. У&nbsp;Telegram або прямо в&nbsp;браузері.",
+  "© 2026 Kai (AI CRM, aii-crm.com). CRM setup your team will use.": "© 2026 Kai (AI CRM, aii-crm.com). Налаштування CRM, якою користуються."
  },
  "meta": {
   "title": "ШІ-асистент, який налаштовує amoCRM, Kommo, Bitrix24 і власні CRM | Kai",
@@ -693,6 +694,10 @@
    [
     "Чи є пробний період?",
     "Так: пробний період — 3 дні, без картки, від моменту підключення CRM. До нього входять ~25 запитів і можливості тарифу Start."
+   ],
+   [
+    "Kai CRM, Kai AI CRM і AII CRM: це одне й те саме?",
+    "Так. Kai, Kai CRM, Kai AI CRM і AII CRM (за адресою сайту aii-crm.com) це один продукт: ШІ-асистент, який налаштовує amoCRM, Kommo, Bitrix24, Pipedrive і HubSpot за повідомленням у чаті. Сам Kai не CRM-система, він працює з твоєю."
    ]
   ]
  },

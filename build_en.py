@@ -51,6 +51,7 @@ EN_LD = {
         ("Does Kai work with HubSpot?", "Yes, in beta, from the Start plan. Connect with the “Sign in with HubSpot” button in the bot or the install link, with no keys or JSON. Kai sets up pipelines, stages and properties, manages deals, contacts, companies, tasks and notes and reviews the funnel. Automations on HubSpot events work from the Pro plan."),
         ("Does Kai work with a custom or in-house CRM?", "Yes, via its API. Your own CRM — custom, in-house or any other with a REST API — connects through a connector spec: the API address, the auth method (OAuth 2.0, API key, bearer or basic) and which endpoints do what. Kai drafts the spec from your docs or asks step by step, then works with it like with amoCRM: pipelines, deals, contacts, tasks, automations. Only the pipelines list is mandatory. Try it first on Kai Sandbox CRM. Connecting is on the Max plan; discussing and drafting the spec is free."),
         ("Is there a trial?", "Yes: a 3-day trial, no card, starting when you connect your CRM. The trial includes ~25 requests and Start-plan features."),
+        ("Are Kai CRM, Kai AI CRM and AII CRM the same thing?", "Yes. Kai, Kai CRM, Kai AI CRM and AII CRM (after the site address aii-crm.com) are one product: an AI assistant that sets up amoCRM, Kommo, Bitrix24, Pipedrive and HubSpot from a chat message. Kai itself is not a CRM system, it works with yours."),
     ],
 }
 
